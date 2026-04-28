@@ -1,0 +1,46 @@
+{
+  "features": [
+    "zone_enc",
+    "month",
+    "day_of_week",
+    "temperature",
+    "rainfall_mm",
+    "population_k",
+    "events_nearby",
+    "prev_week_kg",
+    "is_weekend",
+    "is_summer",
+    "pop_x_temp"
+  ],
+  "classes": [
+    "HIGH",
+    "LOW",
+    "MEDIUM"
+  ],
+  "accuracy": 0.9425,
+  "cv_mean": 0.952,
+  "mae_kg": 48.0,
+  "feature_importance": {
+    "population_k": 0.4035,
+    "events_nearby": 0.342,
+    "prev_week_kg": 0.1424,
+    "pop_x_temp": 0.0592,
+    "temperature": 0.0181,
+    "rainfall_mm": 0.0161,
+    "month": 0.0087,
+    "zone_enc": 0.0046,
+    "day_of_week": 0.0025,
+    "is_weekend": 0.0018,
+    "is_summer": 0.0011
+  },
+  "zones": [
+    "Zone_A1",
+    "Zone_A2",
+    "Zone_B1",
+    "Zone_B2",
+    "Zone_C1",
+    "Zone_C2",
+    "Zone_D1",
+    "Zone_D2"
+  ]
+}

@@ -1,0 +1,31 @@
+# EcoMind AI — Python AI Model Requirements
+# Install with: pip install -r requirements.txt
+
+# ── Core ML ──────────────────────────────────────────────────────────────────
+scikit-learn==1.4.0        # Random Forest, Gradient Boosting, preprocessing
+numpy==1.26.3              # Numerical computing — arrays, math
+pandas==2.1.4              # Tabular data manipulation
+
+# ── Deep Learning (optional — for production CNN upgrade) ────────────────────
+# Uncomment ONE of these if you want a real CNN:
+# tensorflow==2.15.0       # TensorFlow + Keras (easier, larger install)
+# torch==2.1.2             # PyTorch base
+# torchvision==0.16.2      # Image transforms + pretrained models for PyTorch
+
+# ── Image Processing ──────────────────────────────────────────────────────────
+Pillow==10.2.0             # Image loading, resizing, manipulation
+
+# ── API ───────────────────────────────────────────────────────────────────────
+flask==3.0.1               # Lightweight web framework for the AI API
+flask-cors==4.0.0          # CORS headers — allows frontend to call the API
+
+# ── Model persistence ─────────────────────────────────────────────────────────
+joblib==1.3.2              # Fast model save/load (better than pickle for sklearn)
+
+# ── Visualization (optional — for training analysis notebooks) ───────────────
+matplotlib==3.8.2          # Plots, confusion matrix visualization
+seaborn==0.13.1            # Statistical data visualization
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.0       # Load .env config files
+requests==2.31.0           # HTTP client for testing API endpoints

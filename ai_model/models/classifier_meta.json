@@ -1,0 +1,17 @@
+{
+  "classes": [
+    "electronic",
+    "glass",
+    "metal",
+    "organic",
+    "paper",
+    "plastic"
+  ],
+  "n_features": 105,
+  "n_train": 384,
+  "n_test": 96,
+  "test_accuracy": 1.0,
+  "cv_mean": 1.0,
+  "cv_std": 0.0,
+  "img_size": 64
+}
